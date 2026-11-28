@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I am Yashika Singh!
 
-<!--
-**yashikacoder09/yashikacoder09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+- Interested in: Cybersecurity and Full-Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+## Featured Projects
+
+- [CSE103 Lab — LAB 3](https://github.com/yashikacoder09/cse103-lab-LAB3)
+
+  Git workflows, API interaction, and Markdown documentation.
+
+## Currently Working On
+
+- Semester 1 lab projects and building daily problem-solving habits.
+- Improving programming and problem-solving skills.
+
+## Connect With Me
+
+- LinkedIn: ADD_YOUR_LINKEDIN_URL_HERE
+- Email: Your college email (only if you are comfortable making it public).
