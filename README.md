@@ -27,5 +27,5 @@
 
 ## Connect With Me
 
-- LinkedIn: ADD_YOUR_LINKEDIN_URL_HERE
-- Email: Your college email (only if you are comfortable making it public).
+- LinkedIn:https://www.linkedin.com/in/yashika-singh-32bb01432/
+- Email:yashika.jaab@gmail.com
